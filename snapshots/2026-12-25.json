@@ -1,0 +1,83 @@
+[
+  {
+    "title": "Amit Shah touts BharatNet expansion, digital payment surge at Gwalior TMZ launch",
+    "link": "https://government.economictimes.indiatimes.com/news/digital-india/amit-shah-touts-bharatnet-expansion-digital-payment-surge-at-gwalior-tmz-launch/137034480",
+    "source": "Government News | Latest news on eGovernance, Digital India, Smart Cities | ET Government : ETGovernment.com",
+    "summary": "He also highlighted the role of the Jan Dhan-Aadhaar-Mobile (JAM) trinity in expanding digital financial inclusion across economic backgrounds, noting that even small-value purchases are now routinely carried out through digital payments.",
+    "image": "https://img.etb2bimg.com/imgv2/width-120,height-120,resize_mode-2/files/data_file_17937001886869_81730.jpg",
+    "ai_label": "Not Relevant",
+    "category": "🇮🇳 National Updates"
+  },
+  {
+    "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+    "link": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+    "source": "Latest from Space.com",
+    "summary": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
+    "image": "https://cdn.mos.cms.futurecdn.net/M6t7EwYnCCcq2fDm8K2kgU-1920-80.jpg",
+    "ai_label": "Medium Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
+    "link": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
+    "source": "Latest from Space.com",
+    "summary": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
+    "image": "https://cdn.mos.cms.futurecdn.net/Nra4qwp3Z2RAAcAbSpYtd7-1920-80.jpg",
+    "ai_label": "Highly Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+    "link": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+    "source": "Astronomy & Space News - Latest Research | Phys.org",
+    "summary": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory.",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-international-spac-1.jpg",
+    "ai_label": "Medium Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
+    "link": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+    "source": "Astronomy & Space News - Latest Research | Phys.org",
+    "summary": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astronomers using NASA's Hubble Space Telescope have found a planet whose atmosphere i...",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ds-tucanae-a-system-ar.jpg",
+    "ai_label": "Medium Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+    "link": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+    "source": "Astronomy & Space News - Latest Research | Phys.org",
+    "summary": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment.",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/baryon-number-may-be-t.jpg",
+    "ai_label": "Medium Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "China's delayed uncrewed moon mission scheduled for 2027",
+    "link": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
+    "source": "Astronomy & Space News - Latest Research | Phys.org",
+    "summary": "A Chinese uncrewed lunar mission meant to advance efforts to land a crew on the moon is scheduled for next year, Beijing's human spaceflight agency said Thursday, after the original launch was delayed.",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/moon.jpg",
+    "ai_label": "Medium Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "Turkey begins deliveries of its 5,071-lb ‘Typhoon’ anti-ship-seeking ballistic missile",
+    "link": "https://interestingengineering.com/military/turkey-tayfun-block-3-missile-deliveries",
+    "source": "Interesting Engineering",
+    "summary": "Turkey has begun taking delivery of its domestically produced ballistic missile, Tayfun Block-3, capable of...",
+    "image": null,
+    "ai_label": "Not Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "NASA astronauts struggle with stuck clamp during spacewalk to replace failed ISS pump",
+    "link": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
+    "source": "Interesting Engineering",
+    "summary": "Christmas Eve brought a challenging repair operation for two astronauts aboard the International Space Station...",
+    "image": null,
+    "ai_label": "Medium Relevant",
+    "category": "🌌 International Updates"
+  }
+]
