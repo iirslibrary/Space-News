@@ -1,0 +1,74 @@
+[
+  {
+    "title": "UP has provided 10.25 lakh govt jobs since 2017, more than any other state: CM Adityanath",
+    "link": "https://government.economictimes.indiatimes.com/news/governance/up-has-provided-10-25-lakh-govt-jobs-since-2017-more-than-any-other-state-cm-adityanath/137221776",
+    "source": "Government News | Latest news on eGovernance, Digital India, Smart Cities | ET Government : ETGovernment.com",
+    "summary": "Adityanath said Uttar Pradesh had provided nearly 10.25 lakh jobs since the BJP took office in 2017. He announced appointment letters for 32,000 police recruits on January 3, alongside tablet and scooter distribution events.",
+    "image": "https://img.etb2bimg.com/imgv2/width-120,height-120,resize_mode-2/files/data_file_17937001886869_81730.jpg",
+    "ai_label": "Not Relevant",
+    "category": "🇮🇳 National Updates"
+  },
+  {
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "link": "https://www.nasa.gov/news-release/nasa/",
+    "source": "NASA",
+    "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including ret...",
+    "image": "https://images-assets.nasa.gov/image/NHQ20260401_admin_0013/NHQ20260401_admin_0013~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+    "ai_label": "Highly Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "Artemis III SLS Short Stack Rolls Out",
+    "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+    "source": "NASA",
+    "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, [&#8230;]",
+    "image": null,
+    "ai_label": "Highly Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+    "link": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+    "source": "Latest from Space.com",
+    "summary": "NASA's OSIRIS-APEX studied Earth as if it were a distant exoplanet, using sunlight glinting off the oceans to help scientists search for habitable worlds.",
+    "image": "https://cdn.mos.cms.futurecdn.net/ootgM6q9HhePJ7jhSXHbv8-1920-80.png",
+    "ai_label": "Highly Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+    "link": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
+    "source": "Latest from Space.com",
+    "summary": "NASA's employees and their families came out to celebrate the Artemis team’s accomplishments in 2026 on Tuesday, Dec. 29 at the Kennedy Space Center Launch Complex 39B in Florida.",
+    "image": "https://cdn.mos.cms.futurecdn.net/aPctXRhVV6RR6og4RcHZV-1920-80.jpg",
+    "ai_label": "Highly Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+    "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+    "source": "Latest from Space.com",
+    "summary": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
+    "image": "https://cdn.mos.cms.futurecdn.net/mSFbQZis6rbsGLNVd5AiZb-1920-80.jpg",
+    "ai_label": "Highly Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "Upgraded Iron Dome intercepts rockets, cruise missiles, drones in new Israeli test",
+    "link": "https://interestingengineering.com/military/iron-dome-intercepts-rockets-missiles",
+    "source": "Interesting Engineering",
+    "summary": "Israel has successfully tested an upgraded version of its Iron Dome air defense system against...",
+    "image": null,
+    "ai_label": "Not Relevant",
+    "category": "🌌 International Updates"
+  },
+  {
+    "title": "NVIDIA-backed startup gets approval for 88,000 data center satellites in space",
+    "link": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites",
+    "source": "Interesting Engineering",
+    "summary": "The Federal Communications Commission (FCC) has authorized Starcloud, a NVIDIA-back space startup, to operate a...",
+    "image": null,
+    "ai_label": "Highly Relevant",
+    "category": "🌌 International Updates"
+  }
+]
